@@ -1,6 +1,6 @@
 # Fake News Detection 📰
 
-This project implements a **Fake News Detection system** using **Natural Language Processing (NLP)** and **Machine Learning / Deep Learning models**. The goal is to classify news articles as **Real** or **Fake** based on their titles.
+This project implements a **Fake News Detection system** using **Natural Language Processing (NLP)** and **Deep Learning models**. The goal is to classify news articles as **Real** or **Fake** based on their titles.
 
 ---
 
